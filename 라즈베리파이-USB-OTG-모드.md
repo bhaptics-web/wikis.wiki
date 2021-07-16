@@ -20,6 +20,8 @@
     ```modules-load=dwc2,g_ether```. 
 ### 연결
 1. 파이에 Usb 를 연결하고 터미널에서 ping 테스트를 하자  
-  ```ping raspberrypi.local```
+  ```ping raspberrypi.local```.   
+
+    ![Image of ping test](https://user-images.githubusercontent.com/16329817/125916199-a9fa73a2-350a-4889-a464-68585c659a07.png)
 
 
