@@ -28,3 +28,5 @@
    ```ssh pi@raspberrypi.local```
 
 
+### References. 
+- [SSH INTO PI ZERO OVER USB (7 STEPS)](https://desertbot.io/blog/ssh-into-pi-zero-over-usb)
