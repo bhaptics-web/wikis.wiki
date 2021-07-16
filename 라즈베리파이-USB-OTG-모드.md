@@ -22,6 +22,9 @@
 1. 파이에 Usb 를 연결하고 터미널에서 ping 테스트를 하자  
   ```ping raspberrypi.local```.   
 
-    ![Image of ping test](https://user-images.githubusercontent.com/16329817/125916199-a9fa73a2-350a-4889-a464-68585c659a07.png)
+    ![Image of ping test](https://user-images.githubusercontent.com/16329817/125916199-a9fa73a2-350a-4889-a464-68585c659a07.png). 
+
+2. ssh 를 통해서 연결하자. 과정중에 키가 등록이 안되어 있다면 yes 를 눌러주면된다. 기본 패스워드는 *raspberry* 이다
+   ```ssh pi@raspberrypi.local```
 
 
