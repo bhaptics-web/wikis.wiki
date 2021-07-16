@@ -27,6 +27,10 @@
 2. ssh 를 통해서 연결하자. 과정중에 키가 등록이 안되어 있다면 yes 를 눌러주면된다. 기본 패스워드는 *raspberry* 이다
    ```ssh pi@raspberrypi.local```
 
+3. usb0 네트워크 인터페이스가 있는지 확인  
+   ```ifconfig -a``` 
+
 
 ### References. 
-- [SSH INTO PI ZERO OVER USB (7 STEPS)](https://desertbot.io/blog/ssh-into-pi-zero-over-usb)
+- [SSH INTO PI ZERO OVER USB (7 STEPS)](https://desertbot.io/blog/ssh-into-pi-zero-over-usb). 
+- [Howto: ethernet gadget on Pi4B USB C](https://www.raspberrypi.org/forums/viewtopic.php?t=245810)
