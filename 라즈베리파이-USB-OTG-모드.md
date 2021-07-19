@@ -1,5 +1,5 @@
 ## Intro. 
-  기존에 [usb to Uart 변환케이블](https://www.eleparts.co.kr/EPXHLTMR)을 이용한 시리얼 통신 대신에 usb 케이블 연결을 이용한 시리얼 통신이 가능한지를 확인해보자.
+  기존에 [usb to Uart 변환케이블](https://www.eleparts.co.kr/EPXHLTMR)을 이용한 시리얼 통신 대신에 usb c 케이블 연결을 이용한 시리얼 통신이 가능한지를 확인해보자.
 
 ## Table of contents
 * todo
@@ -19,7 +19,7 @@
     rootwait 다음에 아래의 코드를 추가하자  
     ```modules-load=dwc2,g_ether```. 
 ### 연결
-1. 파이에 Usb 를 연결하고 터미널에서 ping 테스트를 하자  
+1. 파이에 Usb type C 를 연결하고 터미널에서 ping 테스트를 하자  
   ```ping raspberrypi.local```.   
 
     ![Image of ping test](https://user-images.githubusercontent.com/16329817/125916199-a9fa73a2-350a-4889-a464-68585c659a07.png). 
