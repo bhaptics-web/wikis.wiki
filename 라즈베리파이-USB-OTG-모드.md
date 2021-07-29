@@ -17,7 +17,7 @@
   ```nano /Volumes/boot/cmdline.txt```. 
 
     rootwait 다음에 아래의 코드를 추가하자  
-    ```modules-load=dwc2,g_ether```. 
+    ```modules-load=dwc2,g_serial```. 
 ### 연결
 1. 파이에 Usb type C 를 연결하고 터미널에서 ping 테스트를 하자  
   ```ping raspberrypi.local```.   
