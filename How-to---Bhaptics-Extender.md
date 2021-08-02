@@ -6,7 +6,7 @@
 ___
 
 ## Prerequisite
-  - connect pi serial port to pc and power on
+  - connect pi usb serial port to pc and power on
   - launch the win app
 
 ## Apis 
