@@ -7,5 +7,5 @@ Contents
       - [Usb 가젯모드 테스트](https://github.com/bhaptics-web/wikis/wiki/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-USB-OTG-%EB%AA%A8%EB%93%9C)
   - production
 
-- Guildline
+- How to
   - [Bhaptics Extender](https://github.com/bhaptics-web/wikis/wiki/How-to---Bhaptics-Extender)
