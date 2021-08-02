@@ -8,4 +8,4 @@ Contents
   - production
 
 - Guildline
-  - [Bhaptics Extender]()
+  - [Bhaptics Extender](https://github.com/bhaptics-web/wikis/wiki/How-to---Bhaptics-Extender)
