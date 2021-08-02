@@ -76,7 +76,12 @@ http://localhost:15889/v1/api/ping?com_port=COM7&device_id=0
 http://localhost:15889/v1/api/position?com_port=COM7&device_id=0
 ```
 ## How to: Win App (will prepare soon)
+- App
+![image](https://user-images.githubusercontent.com/16329817/127858008-585c65b5-7669-4036-8274-c2dcdcdf3f7e.png)
 
 ## How to: Pi to Pc (will prepare soon)  
 - Connect to pi usb serial port to pc
-![images](https://user-images.githubusercontent.com/16329817/127858026-36495e84-1308-450d-85ca-4fb1eaf6fc64.png)
+![image](https://user-images.githubusercontent.com/16329817/127858026-36495e84-1308-450d-85ca-4fb1eaf6fc64.png)
+
+- Check pi usb serial port is added on pc device manager
+![image](https://user-images.githubusercontent.com/16329817/127858024-30152b4c-eb34-4645-8c25-4750abed95ab.png)
