@@ -1,13 +1,24 @@
 ## Table of Contents  
-- Prerequisite
+- How to: Setup Guide
 - Apis  
-- How to: Win App 
-- How to: Pi to Pc 
-___
 
-## Prerequisite
-  - connect pi usb serial port to pc and power on
-  - launch the win app
+### Setup Guide
+
+![image](https://user-images.githubusercontent.com/1837913/128129586-bea59aa2-7bab-4f57-8d89-72dabcb47d61.png)
+
+#### 1. Plug in the power source  from raspberry pi
+
+#### 2. Plugin raspberry pi's blue USB port to the PC.
+You can check your Com port from the device manager.
+
+![image](https://user-images.githubusercontent.com/1837913/128110790-070a0505-63b4-4387-b4b8-9d063be7f0aa.png)
+
+#### 3. Run the driver program (bhaptics-pi-driver.exe)
+* bHaptics Player should be running at this point
+
+![image](https://user-images.githubusercontent.com/1837913/128111646-ea6a3283-429e-4bf3-a259-265c7916421f.png)
+
+
 
 ## Apis 
 ### 1. Getting device list
@@ -75,13 +86,4 @@ http://localhost:15889/v1/api/ping?com_port=COM7&device_id=0
 ```
 http://localhost:15889/v1/api/position?com_port=COM7&device_id=0
 ```
-## How to: Win App (will prepare soon)
-- App
-![image](https://user-images.githubusercontent.com/16329817/127858008-585c65b5-7669-4036-8274-c2dcdcdf3f7e.png)
 
-## How to: Pi to Pc (will prepare soon)  
-- Connect to pi usb serial port to pc
-![image](https://user-images.githubusercontent.com/16329817/127858026-36495e84-1308-450d-85ca-4fb1eaf6fc64.png)
-
-- Check pi usb serial port is added on pc device manager
-![image](https://user-images.githubusercontent.com/16329817/127858024-30152b4c-eb34-4645-8c25-4750abed95ab.png)
