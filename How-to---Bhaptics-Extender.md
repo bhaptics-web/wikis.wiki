@@ -14,6 +14,7 @@ You can check your Com port from the device manager.
 ![image](https://user-images.githubusercontent.com/1837913/128110790-070a0505-63b4-4387-b4b8-9d063be7f0aa.png)
 
 #### 3. Run the driver program (bhaptics-pi-driver.exe)
+* You can download the file [here](https://github.com/bhaptics/bhaptics-player-windows/releases/download/v1.7.1/bhaptics-pi-driver0.5.zip)
 * bHaptics Player should be running at this point
 
 ![image](https://user-images.githubusercontent.com/1837913/128111646-ea6a3283-429e-4bf3-a259-265c7916421f.png)
