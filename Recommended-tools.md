@@ -56,3 +56,7 @@
     ```
   - enable docker on boot  
     ```sudo systemctl enable docker```
+
+
+## ref
+[how to install docker on pi](https://dev.to/elalemanyo/how-to-install-docker-and-docker-compose-on-raspberry-pi-1mo)
