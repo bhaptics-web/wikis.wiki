@@ -20,15 +20,19 @@
    git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ~/powerlevel10k
    echo 'source ~/powerlevel10k/powerlevel10k.zsh-theme' >>~/.zshrc
    ``` 
-- auto-suggestion  
+- auto-suggestion, zsh-syntax-highlighting  
    ```
    git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
+   ```
+   ```
+   git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
    ```
   add below in ~/.zshrc
    ```
    plugins=( 
     # other plugins...
     zsh-autosuggestions
+    zsh-syntax-highlighting
    )
 
    nvm 빠뜨린 부분 추가
