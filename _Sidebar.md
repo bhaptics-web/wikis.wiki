@@ -8,6 +8,7 @@ Contents
     - Experimental
       - [Usb 가젯모드 테스트](https://github.com/bhaptics-web/wikis/wiki/%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-USB-OTG-%EB%AA%A8%EB%93%9C)
   - production
+    - [비햅틱스 익스텐션 파이](https://github.com/bhaptics-web/wikis/wiki/%EB%B9%84%ED%96%85%ED%8B%B1%EC%8A%A4-%EC%9D%B5%EC%8A%A4%ED%85%90%EC%85%98-%ED%8C%8C%EC%9D%B4)
 
 - How to
   - [Bhaptics Extender](https://github.com/bhaptics-web/wikis/wiki/How-to---Bhaptics-Extender)
