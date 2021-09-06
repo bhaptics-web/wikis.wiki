@@ -11,7 +11,8 @@
 ![image](https://user-images.githubusercontent.com/1837913/128110790-070a0505-63b4-4387-b4b8-9d063be7f0aa.png)
 
 
-#### 3. 프로그램을 실행하세요. (bhaptics-pi-driver.exe)
-* bHaptics Player should be running at this point
+#### 3. 드라이버 프로그램을 다운로드 하고 실행하세요. (bhaptics-pi-driver.exe)
+* [다운로드 링크](https://github.com/bhaptics/haptic-library/releases/download/tac-1.6.2/bhaptics-pi-driver0.5.2.zip)
+* bHaptics Player가 같이 필요합니다. 
 
 ![image](https://user-images.githubusercontent.com/1837913/128111646-ea6a3283-429e-4bf3-a259-265c7916421f.png)
