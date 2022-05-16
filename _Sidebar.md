@@ -14,4 +14,4 @@ Contents
   - [Bhaptics Extender](https://github.com/bhaptics-web/wikis/wiki/How-to---Bhaptics-Extender)
 
 - Google analytics
-  - [setup]()
+  - [setup](https://github.com/bhaptics-web/wikis/wiki/google-analytics)
