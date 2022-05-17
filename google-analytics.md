@@ -17,6 +17,7 @@
 |video_progress|when the video progresses past 10%, 25%, 50%, and 75% duration time. For embedded YouTube videos that have JS API support enabled.|video_current_time, video_duration, video_percent, video_provider, video_title, video_url, visible (boolean)|
 |video_start|when the video starts playing.|For embedded YouTube videos that have JS API support enabled.|video_current_time, video_duration, video_percent, video_provider, video_title, video_url, visible (boolean)|
 |view_search_results|each time a user performs a site search, indicated by the presence of a URL query parameter|search_term, optionally ‘q_<additional key="">’ (where <additional key=""> matches an additional query parameter you specify to be collected under advanced settings)|
+#### recommended events - https://support.google.com/analytics/answer/9267735?hl=en&ref_topic=9756175
 
 
 ### debug
